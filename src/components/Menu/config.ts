@@ -22,12 +22,12 @@ const config: MenuEntry[] = [
     ],
   },
   {
-    label: 'SCC Farms',
+    label: 'Mirai Farms',
     icon: 'FarmIcon',
     href: 'https://scc-frontend-dex.vercel.app/farms',
   },
   {
-    label: 'SCC Pools',
+    label: 'Mirai Pools',
     icon: 'PoolIcon',
     href: 'https://scc-frontend-dex.vercel.app/syrup',
   },
