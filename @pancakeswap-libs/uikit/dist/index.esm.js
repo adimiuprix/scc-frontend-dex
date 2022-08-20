@@ -2454,14 +2454,14 @@ var socials = [
         items: [
             {
                 label: "Official Channel",
-                href: "https://t.me/SiaCashCoinChat",
+                href: "https://t.me/",
             },
         ],
     },
     {
         label: "Twitter",
         icon: "TwitterIcon",
-        href: "https://twitter.com/Siacashcoin",
+        href: "https://twitter.com/",
     },
 ];
 var MENU_HEIGHT = 64;
