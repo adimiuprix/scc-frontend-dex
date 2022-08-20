@@ -4,7 +4,7 @@ const config: MenuEntry[] = [
   {
     label: 'Home',
     icon: 'HomeIcon',
-    href: 'https://scc-frontend-dex.vercel.app/',
+    href: 'https://mirai-dex.vercel.app/',
   },
   {
     label: 'Trade',
@@ -24,12 +24,12 @@ const config: MenuEntry[] = [
   {
     label: 'Mirai Farms',
     icon: 'FarmIcon',
-    href: 'https://scc-frontend-dex.vercel.app/farms',
+    href: 'https://mirai-dex.vercel.app/farms',
   },
   {
     label: 'Mirai Pools',
     icon: 'PoolIcon',
-    href: 'https://scc-frontend-dex.vercel.app/syrup',
+    href: 'https://mirai-dex.vercel.app/syrup',
   },
 ]
 export default config
